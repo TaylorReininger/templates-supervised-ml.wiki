@@ -13,6 +13,7 @@ The layout of this project will be as follows:
     * cnn_image_classification
     * linear_regression
     * lstm_time_series_prediction
+    * manual_back_prop
 * 03_unsupervised_ml
     * clustering
     * tsne
