@@ -10,6 +10,7 @@ The layout of this project will be as follows:
     * case_matrix_expansion
     * tcp_ip
     * hyper_parameter_tuning
+    * web_scraping
 * 02_supervised_ml
     * cnn_image_classification
     * linear_regression
