@@ -9,6 +9,7 @@ The layout of this project will be as follows:
     * pandas_commands
     * case_matrix_expansion
     * tcp_ip
+    * hyper_parameter_tuning
 * 02_supervised_ml
     * cnn_image_classification
     * linear_regression
