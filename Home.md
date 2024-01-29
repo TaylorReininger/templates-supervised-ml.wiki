@@ -15,6 +15,7 @@ The layout of this project will be as follows:
     * cnn_image_classification
     * linear_regression
     * lstm_time_series_prediction
+    * transformer_timer_series_prediction
     * manual_back_prop
 * templates_unsupervised_ml
     * clustering
@@ -24,7 +25,9 @@ The layout of this project will be as follows:
     * shallow_rl
     * deep_rl
     * multi_agent_rl
-
+* templates_generative_ai
+    * gan
+    * llm
 
 
 
