@@ -5,22 +5,22 @@ This page will serve as the landing page for tutorials and write-ups of the topi
 
 The layout of this project will be as follows:
 
-* 01_python_tools
+* templates_python_tools
     * pandas_commands
     * case_matrix_expansion
     * tcp_ip
     * hyper_parameter_tuning
     * web_scraping
-* 02_supervised_ml
+* templates_supervised_ml
     * cnn_image_classification
     * linear_regression
     * lstm_time_series_prediction
     * manual_back_prop
-* 03_unsupervised_ml
+* templates_unsupervised_ml
     * clustering
     * tsne
     * umap
-* 04_reinforcement_learning
+* templates_reinforcement_learning
     * shallow_rl
     * deep_rl
     * multi_agent_rl
